@@ -1,0 +1,165 @@
+.about__intro-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 44px;
+  align-items: start;
+  margin-bottom: 64px;
+}
+
+.about__body-note {
+  margin-top: 18px;
+  font-size: 0.98rem;
+  color: var(--text-silver);
+  line-height: 1.75;
+}
+
+.about__mv-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.about__mv-card {
+  padding: 24px 26px;
+}
+
+.about__mv-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.about__mv-header h3 {
+  font-size: 1.12rem;
+  font-weight: 600;
+}
+
+.about__mv-card p {
+  font-size: 0.95rem;
+  color: var(--text-silver-bright);
+  line-height: 1.65;
+}
+
+.about__icon-teal {
+  color: var(--accent-teal);
+}
+
+.about__icon-violet {
+  color: var(--accent-violet);
+}
+
+.about__subhead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.about__subhead h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.about__subhead p {
+  font-size: 0.92rem;
+  color: var(--text-silver);
+}
+
+.about__disciplines-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.about__discipline-card {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.about__discipline-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-teal-dim);
+  color: var(--accent-teal);
+  border: 1px solid var(--accent-teal-border);
+  margin-bottom: 4px;
+}
+
+.about__discipline-card h4 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.about__discipline-card p {
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: var(--text-silver);
+}
+
+.about__values-bar {
+  background: rgba(21, 31, 50, 0.45);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 26px 28px;
+}
+
+.about__values-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent-teal);
+  margin-bottom: 18px;
+}
+
+.about__values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.about__value-item h4 {
+  font-size: 0.98rem;
+  margin-bottom: 6px;
+}
+
+.about__value-item p {
+  font-size: 0.88rem;
+  color: var(--text-silver);
+}
+
+@media (max-width: 1100px) {
+  .about__disciplines-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .about__intro-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .about__values-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .about__disciplines-grid {
+    grid-template-columns: 1fr;
+  }
+}

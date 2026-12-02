@@ -1,0 +1,76 @@
+.problem__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.problem__card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.problem__card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.problem__number {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent-teal);
+  letter-spacing: 0.08em;
+}
+
+.problem__card-title {
+  font-size: 1.32rem;
+  font-weight: 600;
+}
+
+.problem__card-summary {
+  font-size: 0.94rem;
+  color: var(--text-silver);
+  line-height: 1.68;
+}
+
+.problem__visual-box {
+  background: rgba(11, 17, 28, 0.72);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  margin-top: auto;
+}
+
+.problem-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.problem__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.problem__tag {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  color: var(--text-silver-bright);
+  background: rgba(139, 155, 176, 0.1);
+  border: 1px solid var(--border-subtle);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+@media (max-width: 860px) {
+  .problem__grid {
+    grid-template-columns: 1fr;
+  }
+}

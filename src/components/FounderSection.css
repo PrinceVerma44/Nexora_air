@@ -1,0 +1,144 @@
+.founder-card {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 36px;
+  padding: 36px;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(21, 31, 50, 0.78), rgba(16, 24, 39, 0.88));
+}
+
+.founder-card__identity {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.founder-avatar {
+  position: relative;
+  width: 78px;
+  height: 78px;
+  border-radius: 18px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(85, 230, 193, 0.16), rgba(167, 139, 250, 0.18));
+  border: 1px solid var(--accent-teal-border);
+}
+
+.founder-avatar__monogram {
+  font-family: var(--font-heading);
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--text-white);
+  letter-spacing: 0.04em;
+}
+
+.founder-avatar__icon {
+  position: absolute;
+  bottom: -6px;
+  right: -6px;
+  background: var(--bg-deep);
+  color: var(--accent-teal);
+  border: 1px solid var(--accent-teal-border);
+  border-radius: 999px;
+  padding: 3px;
+  width: 24px;
+  height: 24px;
+}
+
+.founder-name {
+  font-size: 1.65rem;
+  margin-bottom: 4px;
+}
+
+.founder-role {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--accent-teal);
+  margin-bottom: 12px;
+}
+
+.founder-edu {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--text-silver-bright);
+  line-height: 1.5;
+}
+
+.founder-edu svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--accent-violet);
+}
+
+.founder-card__details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-left: 32px;
+  border-left: 1px solid var(--border-subtle);
+}
+
+.founder-bio {
+  font-size: 0.96rem;
+  color: var(--text-silver-bright);
+  line-height: 1.7;
+}
+
+.founder-interests__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-silver);
+  margin-bottom: 12px;
+}
+
+.founder-interests__label svg {
+  color: var(--accent-teal);
+}
+
+.founder-interests__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.founder-interest-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  color: var(--text-white);
+  background: rgba(16, 24, 39, 0.8);
+  border: 1px solid var(--border-medium);
+}
+
+@media (max-width: 900px) {
+  .founder-card {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 26px;
+  }
+  .founder-card__details {
+    padding-left: 0;
+    padding-top: 20px;
+    border-left: none;
+    border-top: 1px solid var(--border-subtle);
+  }
+}
+
+@media (max-width: 520px) {
+  .founder-card__identity {
+    flex-direction: column;
+  }
+}

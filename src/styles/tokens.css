@@ -1,0 +1,53 @@
+/* ==========================================================================
+   NEXORA Design System Tokens
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --bg-primary: #101827;
+  --bg-deep: #0b111c;
+  --bg-surface: #151f32;
+  --bg-surface-elevated: #1b273d;
+  --bg-glass: rgba(16, 24, 39, 0.72);
+  --bg-glass-card: rgba(21, 31, 50, 0.64);
+
+  /* Accents */
+  --accent-teal: #55e6c1;
+  --accent-teal-dim: rgba(85, 230, 193, 0.14);
+  --accent-teal-border: rgba(85, 230, 193, 0.32);
+
+  --accent-violet: #a78bfa;
+  --accent-violet-dim: rgba(167, 139, 250, 0.14);
+  --accent-violet-border: rgba(167, 139, 250, 0.32);
+
+  /* Neutrals */
+  --text-white: #ffffff;
+  --text-silver: #8b9bb0;
+  --text-silver-bright: #c5d0de;
+  --text-muted: #64748b;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(139, 155, 176, 0.16);
+  --border-medium: rgba(139, 155, 176, 0.28);
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1220px;
+  --nav-height: 76px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  /* Shadows & Glows */
+  --shadow-card: 0 20px 50px -20px rgba(0, 0, 0, 0.65);
+  --shadow-glow-teal: 0 0 40px -10px rgba(85, 230, 193, 0.24);
+  --shadow-glow-violet: 0 0 40px -10px rgba(167, 139, 250, 0.24);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
