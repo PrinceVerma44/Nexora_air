@@ -1,4 +1,6 @@
 import React, { useEffect, useState } from 'react';
+import { Link, NavLink } from 'react-router-dom';
+import { motion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { NAV_LINKS } from '../data/nexoraData';
 import './Navbar.css';
@@ -6,24 +8,9 @@ import './Navbar.css';
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [activeId, setActiveId] = useState('home');
 
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 24);
-
-      const scrollPos = window.scrollY + 140;
-      let current = 'home';
-      for (const link of NAV_LINKS) {
-        const id = link.href.slice(1);
-        const el = document.getElementById(id);
-        if (el && el.offsetTop <= scrollPos) {
-          current = id;
-        }
-      }
-      setActiveId(current);
-    };
-
+    const handleScroll = () => setScrolled(window.scrollY > 24);
     handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
@@ -44,7 +31,7 @@ export default function Navbar() {
   return (
     <header className={`navbar ${scrolled ? 'navbar--scrolled' : ''}`}>
       <div className="container navbar__inner">
-        <a href="#home" className="navbar__brand" aria-label="NEXORA Home">
+        <Link to="/" className="navbar__brand" aria-label="NEXORA Home" onClick={handleLinkClick}>
           <svg
             width="32"
             height="32"
@@ -65,27 +52,38 @@ export default function Navbar() {
             <circle cx="43" cy="22" r="3.5" fill="#55E6C1" />
           </svg>
           <span className="navbar__wordmark">NEXORA</span>
-        </a>
+        </Link>
 
         <nav className="navbar__nav" aria-label="Primary navigation">
-          {NAV_LINKS.map((item) => {
-            const isActive = activeId === item.href.slice(1);
-            return (
-              <a
-                key={item.href}
-                href={item.href}
-                className={`navbar__link ${isActive ? 'navbar__link--active' : ''}`}
-              >
-                {item.label}
-              </a>
-            );
-          })}
+          {NAV_LINKS.map((item) => (
+            <NavLink
+              key={item.to}
+              to={item.to}
+              end={item.to === '/'}
+              className={({ isActive }) =>
+                `navbar__link ${isActive ? 'navbar__link--active' : ''}`
+              }
+            >
+              {({ isActive }) => (
+                <>
+                  {isActive && (
+                    <motion.span
+                      layoutId="nav-pill"
+                      className="navbar__link-pill"
+                      transition={{ type: 'spring', stiffness: 420, damping: 34 }}
+                    />
+                  )}
+                  <span className="navbar__link-label">{item.label}</span>
+                </>
+              )}
+            </NavLink>
+          ))}
         </nav>
 
         <div className="navbar__actions">
-          <a href="#air-intelligence" className="btn btn--primary btn--sm navbar__cta">
+          <Link to="/air-intelligence" className="btn btn--primary btn--sm navbar__cta">
             Air Intelligence
-          </a>
+          </Link>
           <button
             type="button"
             className="navbar__toggle"
@@ -107,16 +105,17 @@ export default function Navbar() {
         >
           <div className="container navbar__mobile-list">
             {NAV_LINKS.map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
+              <NavLink
+                key={item.to}
+                to={item.to}
+                end={item.to === '/'}
                 onClick={handleLinkClick}
-                className={`navbar__mobile-link ${
-                  activeId === item.href.slice(1) ? 'navbar__mobile-link--active' : ''
-                }`}
+                className={({ isActive }) =>
+                  `navbar__mobile-link ${isActive ? 'navbar__mobile-link--active' : ''}`
+                }
               >
                 {item.label}
-              </a>
+              </NavLink>
             ))}
           </div>
         </nav>

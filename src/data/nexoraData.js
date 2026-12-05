@@ -1,24 +1,23 @@
 // Centralized content and clearly labeled DEMONSTRATION DATA for NEXORA
 
+// Multi-page routes (HashRouter, so the single-file build still works over file://)
 export const NAV_LINKS = [
-  { label: 'Home', href: '#home' },
-  { label: 'About', href: '#about' },
-  { label: 'Problem', href: '#problem' },
-  { label: 'Air Intelligence', href: '#air-intelligence' },
-  { label: 'Technology', href: '#technology' },
-  { label: 'Divisions', href: '#divisions' },
-  { label: 'Research', href: '#research' },
-  { label: 'Founder', href: '#founder' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home', to: '/' },
+  { label: 'About', to: '/about' },
+  { label: 'Air Intelligence', to: '/air-intelligence' },
+  { label: 'Technology', to: '/technology' },
+  { label: 'Divisions', to: '/divisions' },
+  { label: 'Founder', to: '/founder' },
+  { label: 'Contact', to: '/contact' },
 ];
 
 export const FOOTER_LINKS = [
-  { label: 'Home', href: '#home' },
-  { label: 'About', href: '#about' },
-  { label: 'Technology', href: '#technology' },
-  { label: 'Air Intelligence', href: '#air-intelligence' },
-  { label: 'Research', href: '#research' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home', to: '/' },
+  { label: 'About', to: '/about' },
+  { label: 'Technology', to: '/technology' },
+  { label: 'Air Intelligence', to: '/air-intelligence' },
+  { label: 'Divisions', to: '/divisions' },
+  { label: 'Contact', to: '/contact' },
 ];
 
 export const ABOUT_DISCIPLINES = [

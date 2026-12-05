@@ -1,0 +1,43 @@
+/* Multi-page layer: page wrapper, route progress bar, nav underline */
+
+.page {
+  min-height: calc(100vh - var(--nav-height));
+}
+
+#main-content:focus {
+  outline: none;
+}
+
+.route-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 1100;
+  transform-origin: left center;
+  background: linear-gradient(90deg, var(--accent-teal), var(--accent-violet));
+  box-shadow: 0 0 12px rgba(85, 230, 193, 0.6);
+}
+
+/* Sliding active-link pill in the navbar */
+.navbar__link {
+  position: relative;
+}
+
+.navbar__link--active {
+  background: transparent;
+}
+
+.navbar__link-pill {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: var(--radius-sm);
+  background: rgba(85, 230, 193, 0.1);
+  box-shadow: inset 0 -2px 0 var(--accent-teal);
+}
+
+.navbar__link-label {
+  position: relative;
+}

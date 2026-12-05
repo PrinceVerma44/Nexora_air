@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowRight, Compass, Radio } from 'lucide-react';
 import './HeroSection.css';
 
@@ -213,14 +214,14 @@ export default function HeroSection() {
           </p>
 
           <div className="hero__actions">
-            <a href="#air-intelligence" className="btn btn--primary">
+            <Link to="/air-intelligence" className="btn btn--primary">
               <span>Explore Our Technology</span>
               <ArrowRight size={18} aria-hidden="true" />
-            </a>
-            <a href="#about" className="btn btn--secondary">
+            </Link>
+            <Link to="/about" className="btn btn--secondary">
               <Compass size={18} aria-hidden="true" />
               <span>Our Mission</span>
-            </a>
+            </Link>
           </div>
 
           <div className="hero__pillars" aria-label="Initial development focus">

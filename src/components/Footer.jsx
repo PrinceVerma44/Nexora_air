@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { FOOTER_LINKS } from '../data/nexoraData';
 import './Footer.css';
 
@@ -13,9 +14,9 @@ export default function Footer() {
 
         <nav className="footer__nav" aria-label="Footer navigation">
           {FOOTER_LINKS.map((link) => (
-            <a key={link.href} href={link.href} className="footer__link">
+            <Link key={link.to} to={link.to} className="footer__link">
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
 

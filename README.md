@@ -35,3 +35,11 @@ npm run preview
 ## Notes
 - All metrics displayed in the **NEXORA Air Intelligence** dashboard are clearly labeled **DEMONSTRATION DATA** for interface preview purposes only.
 - The contact form performs client-side validation and prepares the inquiry locally; connect a backend endpoint or form service in `src/components/ContactSection.jsx` for live delivery.
+
+
+## Multi-page structure
+
+The site is now a multi-page app using `HashRouter` (so the single-file `index.html` still works by double-click).
+Pages: Home, About, Air Intelligence, Technology (+ Research), Divisions, Founder, Contact.
+Page transitions use `framer-motion` and are disabled automatically for `prefers-reduced-motion`.
+Section components, text, backend and API code are unchanged; only routing and navigation were rewired.
